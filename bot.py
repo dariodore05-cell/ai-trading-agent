@@ -1,3 +1,5 @@
+import requests
+
 API = "https://api.bybit.com/v5/market/tickers"
 
 def get_bybit_json(url, params, timeout=20):
