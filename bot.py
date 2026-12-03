@@ -1,3 +1,4 @@
+
 import requests
 
 API = "https://api.bybit.eu/v5/market/tickers"
@@ -90,8 +91,4 @@ def run_bot():
         print(result, flush=True)
 
     if not results:
-        raise RuntimeError("Nessuna coppia è stata analizzata correttamente.")
-
-
-if __name__ == "__main__":
-    run_bot() 
+        raise RuntimeError("Nessuna coppia è stata analizz
